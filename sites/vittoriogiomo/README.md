@@ -32,3 +32,13 @@ A standalone, responsive static website for Vittorio Giomo. Netlify base directo
 - Add final canonical URL, social preview image and sitemap once domain is known.
 
 Do not publish unverified titles, dates, institutional affiliations, archive counts or claims of certified colour matching.
+
+## Search visibility
+
+- `SEO_SYSTEM.md`: ongoing Google and AI discovery strategy, launch gates and measurement cadence.
+- `SEO_CHANGELOG.md`: dated record of SEO changes.
+- `robots.txt`: public crawling allowed; add absolute sitemap URL after production domain is confirmed.
+- `llms.txt`: concise orientation for AI systems; not a guarantee of inclusion or citation.
+- Homepage includes descriptive metadata and Schema.org Person JSON-LD linked to Vittorio's verified LinkedIn profile.
+
+Do not add canonical URLs or an XML sitemap until the production domain and preferred hostname are confirmed.
