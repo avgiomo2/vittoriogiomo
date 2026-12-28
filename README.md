@@ -4,9 +4,16 @@ One repository, two independent static websites and shared colour/trend research
 
 - `sites/vittoriogiomo/` — V09 editorial site with animated six-colour palette.
 - `sites/tessuteca/` — experimental archive demonstration with sample filters (CSS placeholders, not real catalogued records).
-- `research/COLOUR_TRENDS_REFERENCES.md` — maintained references and benchmarks.
+- `research/COLOUR_TRENDS_REFERENCES.md` — cumulative forecasting, textile design, trend intelligence, digitisation and archive directory.
+
+## Vittorio Giomo — positioning note
+
+LinkedIn positioning phrase supplied by Vittorio: **“Sustainable Thinker Community”**. Treat this as an important messaging reference for the biography and editorial positioning. Before publishing it as a formal title or affiliation, verify the exact LinkedIn profile URL and the phrase's context (headline, community affiliation or descriptive wording).
+
+The editorial direction should connect colour forecasting, textile culture, sustainability and material evidence through Vittorio's own experience and original research. Historical roles and institutional affiliations must be supported by dated primary sources before publication.
 
 ## Netlify configuration
+
 Connect this repository twice, creating two **independent** Netlify projects from `main`:
 
 | Project | Base directory | Build command | Publish directory |
