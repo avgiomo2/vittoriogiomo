@@ -5,7 +5,7 @@ One repository, two independent static websites and shared colour/trend research
 - `sites/vittoriogiomo/` — V09 editorial site with animated six-colour palette.
 - `sites/tessuteca/` — experimental archive demonstration with sample filters (CSS placeholders, not real catalogued records).
 - `research/COLOUR_TRENDS_REFERENCES.md` — cumulative forecasting, textile design, trend intelligence, digitisation and archive directory.
-- `research/VITTORIO_PUBLIC_RECORD_2026-12-30.md` — sourced public biography, press, institutional evidence, initiatives, social channels and verification register.\n- `research/VITTORIO_BIOGRAPHY_AND_CHRONOLOGY.md` — working short/medium biography, career timeline, speaking and publication record, evidence status and priority document requests.
+- `research/VITTORIO_PUBLIC_RECORD_2026-12-30.md` — sourced public biography, press, institutional evidence, initiatives, social channels and verification register.- `research/VITTORIO_BIOGRAPHY_AND_CHRONOLOGY.md` — working short/medium biography, career timeline, speaking and publication record, evidence status and priority document requests.
 
 ## Vittorio Giomo — positioning note
 
