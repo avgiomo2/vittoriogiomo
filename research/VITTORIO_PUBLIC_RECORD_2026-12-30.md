@@ -185,6 +185,7 @@ Keep these as distinct but related entities in the site and archive:
 - The supplied LinkedIn group URL is the primary destination to verify.
 - Before public launch of a dedicated page, collect: exact group name, founding date, current description, membership count with capture date, administrator confirmation, funding context, representative posts and permission to reproduce member contributions.
 - Avoid presenting it as an incorporated association or commercial platform unless documented.
+- Disambiguation: web searches also return unrelated organisations and events using the generic names “Future Textiles” / “Future Textile” (including academic research groups, textile companies and a French sourcing fair). Do not merge those entities with Giomo's LinkedIn community; the identification here rests on his own post addressed to FUTURE TEXTILES members and the group URL supplied by the user.
 
 ### LONGEVITY MATTER
 - Treat as an initiative associated with FUTURE TEXTILES, not as a synonym for the group.
