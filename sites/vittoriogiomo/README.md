@@ -1,44 +1,30 @@
-# Vittorio Giomo — editorial website
+# Vittorio Giomo — visual V2
 
-A standalone, responsive static website for Vittorio Giomo. Netlify base directory: `sites/vittoriogiomo`; publish directory: `.`; no build command required.
+Parallel visual direction for review. The previous editorial launch branch remains unchanged.
 
-## Editorial structure
+## Direction
 
-- Positioning: textile designer, colour forecaster and independent thinker.
-- Colour intelligence and textile design practice.
-- Sustainable Thinker Community.
-- Future Textiles and Longevity Matter.
-- TESSUTECA as the material-memory project.
-- Biography and selected professional experience.
-- Contact and collaboration.
+A photographic, archive-led editorial treatment connecting the original Vittorio Giomo & Partners studio (documented on its archived 2004 website as founded in 1994) with the present work across colour intelligence, textile design, sustainable thinking and material culture.
 
-## Design
+## Preview safeguards
 
-- Monolith-inspired editorial layout, strong typography and restrained palette.
-- Approved sequential six-colour split-flap animation retained.
-- Responsive navigation and mobile layouts.
-- Reduced-motion support, keyboard focus states and skip link.
-- No third-party font, script or image dependencies.
+- The page is deliberately marked `noindex,nofollow`.
+- No canonical URL or sitemap is published until the production domain and preferred hostname are confirmed.
+- The preview stamp is visible on the page.
+- Do not deploy this branch to the production domain.
 
-## Pre-launch checks
+## Images
 
-- Add and verify Vittorio's exact LinkedIn profile URL.
-- Confirm preferred public contact route (email or LinkedIn).
-- Confirm biography wording, chronology, institutional roles and dates.
-- Confirm any portrait / project images and usage rights.
-- Replace temporary contact copy before launch.
-- Test on iPhone, Android, desktop and tablet; verify keyboard navigation.
-- Connect the Netlify site and assign the final domain.
-- Add final canonical URL, social preview image and sitemap once domain is known.
+Current photos are temporary Unsplash visual-study assets. See `IMAGE_CREDITS.md`. They are not images from the TESSUTECA collection and should be replaced with owner-supplied or commissioned photography before final production.
 
-Do not publish unverified titles, dates, institutional affiliations, archive counts or claims of certified colour matching.
+## SEO
 
-## Search visibility
+- Unique page title and meta description.
+- Open Graph and Twitter large-image metadata.
+- Schema.org Person JSON-LD with conservative role wording and verified LinkedIn profile.
+- Semantic section structure, accessible image alt text, skip link and responsive layout.
+- Canonical URL, sitemap, production robots directives and Search Console setup remain launch gates.
 
-- `SEO_SYSTEM.md`: ongoing Google and AI discovery strategy, launch gates and measurement cadence.
-- `SEO_CHANGELOG.md`: dated record of SEO changes.
-- `robots.txt`: public crawling allowed; add absolute sitemap URL after production domain is confirmed.
-- `llms.txt`: concise orientation for AI systems; not a guarantee of inclusion or citation.
-- Homepage includes descriptive metadata and Schema.org Person JSON-LD linked to Vittorio's verified LinkedIn profile.
+## Historical source
 
-Do not add canonical URLs or an XML sitemap until the production domain and preferred hostname are confirmed.
+See `../../research/ARCHIVED_GIOMO_IT_2004.md` for the recovered first-party copy and source limitations.
